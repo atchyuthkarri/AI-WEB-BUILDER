@@ -104,7 +104,6 @@ const Projects = () => {
         <div className='flex-1 p-2 pl-0'>
           Project preview
         </div>
-
       </div>
     </div>
   ):
